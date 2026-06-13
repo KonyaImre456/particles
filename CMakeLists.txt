@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.15)
+project(mod_2 CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(particles src/main.cpp)
+target_include_directories(particles PRIVATE include)
